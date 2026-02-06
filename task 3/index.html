@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List Web App</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>To-Do List Web App</h1>
+        </header>
+
+        <main class="main-content">
+            <!-- Left Panel: Form -->
+            <section class="form-section">
+                <div class="card form-card">
+                    <form id="taskForm">
+                        <input type="hidden" id="taskId">
+                        <div class="form-group">
+                            <input type="text" id="taskTitle" placeholder="Title" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="taskDesc" placeholder="Description" rows="8" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-save" id="saveBtn">Save</button>
+                    </form>
+                </div>
+            </section>
+
+            <!-- Right Panel: Lists -->
+            <section class="list-section">
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="pending">Pending Tasks</button>
+                    <button class="tab-btn" data-tab="completed">Completed Tasks</button>
+                </div>
+
+                <div class="list-header">
+                    <span>Title</span>
+                    <span>Description</span>
+                    <span>Actions</span>
+                </div>
+
+                <div id="pendingList" class="task-list active-list">
+                    <!-- Tasks will be injected here -->
+                </div>
+
+                <div id="completedList" class="task-list">
+                    <!-- Completed tasks will be injected here -->
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>

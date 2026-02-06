@@ -1,0 +1,223 @@
+/* Reset and base styles */
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #0a0e27;
+    color: #1a2b3b;
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Video Background */
+.video-bg {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* Navbar & Hero */
+.hero {
+    position: relative;
+    background: linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.3) 100%);
+    padding-bottom: 40px;
+    box-shadow: 0 2px 16px rgba(0,0,0,0.04);
+}
+.hero-bg {
+    background: none;
+    height: 260px;
+    width: 100%;
+    position: absolute;
+    top: 0; left: 0;
+    z-index: 0;
+    border-bottom-left-radius: 50% 40px;
+    border-bottom-right-radius: 50% 40px;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 32px 40px 0 40px;
+    position: relative;
+    z-index: 2;
+}
+.logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #e50914;
+    letter-spacing: 1px;
+}
+.lang {
+    font-size: 1rem;
+    color: #d0d0d0;
+    cursor: pointer;
+}
+.hero-content {
+    text-align: center;
+    margin-top: 40px;
+    position: relative;
+    z-index: 2;
+}
+.hero-content h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    color: #ffffff;
+}
+.subtitle {
+    font-size: 1.2rem;
+    color: #d0d0d0;
+    margin-bottom: 28px;
+}
+.cta-btn {
+    display: inline-block;
+    background: #008060;
+    color: #fff;
+    padding: 14px 32px;
+    border-radius: 32px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-decoration: none;
+    margin-bottom: 10px;
+    transition: background 0.2s;
+}
+.cta-btn:hover {
+    background: #005c46;
+}
+.cta-btn.small {
+    padding: 8px 20px;
+    font-size: 1rem;
+}
+.guarantee {
+    font-size: 0.95rem;
+    color: #008060;
+    margin-top: 10px;
+    letter-spacing: 1px;
+}
+
+/* Features Section */
+.features {
+    max-width: 900px;
+    margin: 60px auto 0 auto;
+    padding: 0 20px;
+}
+.feature-row {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 48px;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+    padding: 32px 24px;
+}
+.feature-row.reverse {
+    flex-direction: row-reverse;
+}
+.feature-img img {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+    display: block;
+    margin: 0 auto;
+}
+.feature-text h2 {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+.feature-text p {
+    font-size: 1.05rem;
+    color: #3a4a5b;
+    margin-bottom: 12px;
+}
+.device-icons span {
+    font-size: 1.5rem;
+    margin-right: 8px;
+}
+
+/* Advantages */
+.advantages {
+    display: flex;
+    justify-content: center;
+    gap: 32px;
+    margin: 48px auto 0 auto;
+    max-width: 900px;
+    padding: 0 20px;
+}
+.advantage {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+    padding: 28px 18px;
+    flex: 1;
+    text-align: center;
+}
+.adv-icon {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+}
+.see-more {
+    text-align: center;
+    margin: 18px 0 0 0;
+}
+.see-more a {
+    color: #008060;
+    text-decoration: none;
+    font-weight: 500;
+}
+.see-more a:hover {
+    text-decoration: underline;
+}
+
+/* Global Section */
+.global {
+    background: #fbeff3;
+    margin-top: 60px;
+    padding: 48px 0 32px 0;
+    text-align: center;
+}
+.global h2 {
+    font-size: 2rem;
+    margin-bottom: 24px;
+}
+.map img {
+    width: 320px;
+    max-width: 90vw;
+    margin-bottom: 24px;
+}
+.stats {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    margin-bottom: 18px;
+}
+.stat {
+    font-size: 2.1rem;
+    font-weight: bold;
+    color: #e50914;
+}
+.see-list a {
+    color: #008060;
+    text-decoration: none;
+    font-weight: 500;
+}
+.see-list a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+    .features, .advantages {
+        flex-direction: column;
+        gap: 18px;
+    }
+    .feature-row {
+        flex-direction: column !important;
+        gap: 18px;
+        text-align: center;
+    }
+}
